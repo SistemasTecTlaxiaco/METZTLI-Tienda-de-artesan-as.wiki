@@ -1,11 +1,11 @@
-# My menu
+
 * [Home][home]
 * [Portada][Portada]
 * [ÍNDICE][[ÍNDICE]
 * [Lista de figuras][figuras]
 * [Lista De Tablas][tablas]
 1. [Introducción][introducción]
-2. [Participantes del equipo][participantes]
+2. [Participantes del Equipo][participantes]
 3. [Descripción Del Sistema][descripción]
 4. [Objetivos Del Sistema][objetivos]
 5. [Catálogos de requisitos del sistema][catálogos]
