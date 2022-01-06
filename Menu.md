@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
-* [Portada][PORTADA]
-* [índice][índice]
+* [Portada][Portada]
+* [índice][[INDICE]
 * [Lista De Ilustraciones][figuras]
 * [Lista De Tablas][tablas]
 1. [Introducción][introducción]
