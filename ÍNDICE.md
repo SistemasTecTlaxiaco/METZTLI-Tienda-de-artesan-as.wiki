@@ -1,5 +1,5 @@
 ## **ÍNDICE**
-## **ÍNDICE**
+
 ## [Listado de figuras](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Listado-de-figuras)
 ##  [Lista de Tablas]
 ## [ Introducción]
