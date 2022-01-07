@@ -1,7 +1,7 @@
 ## **ÍNDICE**
 
-## [Listado de figuras](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Listado-de-figuras)
-##  [Lista de Tablas]
+## [Listado de Ilustraciones]https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones)
+##  [Lista de Tablas](
 ## [ Introducción]
 ## [2. Participantes del Proyecto ]
 ## [3. Descripción del Proyecto]
