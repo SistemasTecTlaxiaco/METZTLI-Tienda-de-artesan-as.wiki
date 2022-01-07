@@ -1,4 +1,5 @@
 ![caso uso](https://user-images.githubusercontent.com/62117067/104383144-fc810780-54f4-11eb-888a-36c08663a0c2.png)
+Ilustración 8. CASO USO 
 ![uso1](https://user-images.githubusercontent.com/62117067/104383760-f5a6c480-54f5-11eb-9375-cd0bfad9b274.png)
 Tabla 3.Registrar compras realizadas 
 # Registrar datos del producto.
