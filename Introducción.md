@@ -1,5 +1,2 @@
-• ALCANCE: El alcance de este sistema es ampliar la compra-venta de productos artesanales, promoviendo el turismo dentro de distintas regiones en el país, a través de una tienda en línea que propone otorgar bonificaciones de acuerdo a su ubicación.
-
-***
-
-• OBJETIVO: Aumentar el flujo de comercio dentro de los grupos artesanos que existen en las regiones étnicas mexicanas mediante un sistema de gestión de compras y ventas.
+Con la creación de este proyecto se tiene en mente crear una aplicación la cual va a permitir la compra y venta de artesanías 100% hechas por manos Mexicanas a través de esta aplicación haciendo envíos nacionales he internacionales. 
+Así como también tiene como finalidad dar mas oportunidades de trabajo a personas indígenas y también que nuestras artesanías Mexicanas no se pierdan y todo el mundo las conozcan.
