@@ -10,6 +10,6 @@
 ## [5.2  Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-Funcionales)
 ## [5.2.1  Diagramas de casos de uso ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Diagramas-De-Caso-De-Uso)
 ## [5.2.2  Definición de actores ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Definici%C3%B3n-De-Actores)
-## [5.2.3  Casos de uso del sistema ]
-## [5.3  Requisitos no funcionales ]
-## [6. Matriz de rastreabilidad objetivos/requisitos]
+## [5.2.3  Casos de uso del sistema ]https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Casos-De-Uso-Del-Sistema
+## [5.3  Requisitos no funcionales ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales)
+## [6. Matriz de rastreabilidad objetivos/requisitos] (https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos)
