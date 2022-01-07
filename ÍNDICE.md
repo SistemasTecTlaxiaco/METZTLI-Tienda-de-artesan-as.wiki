@@ -2,7 +2,7 @@
 
 ## [Listado de Ilustraciones](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones)
 ##  [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas)
-## [ Introducción](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n)
+## [1.  Introducción](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n)
 ## [2. Participantes del Proyecto ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Participantes-Del-Proyecto)
 ## [3. Descripción del Proyecto](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Descripci%C3%B3n-Del-Sistema)
 ## [4. Objetivo del Sistema ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Objetivos-del-Sistema)
