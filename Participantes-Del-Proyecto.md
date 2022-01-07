@@ -1,4 +1,4 @@
-* Fernando Miguel López Líder del equipo
-* Nayeli Anai González López 
-* Luis Carlos Rendon Aparicio 
-* Arturo Angón José 
+* Fernando Miguel López                 Líder del equipo
+* Nayeli Anai González López            Diseñador 
+* Luis Carlos Rendon Aparicio           Programador y Analista 
+* Arturo Angón José                     Ensayador 
