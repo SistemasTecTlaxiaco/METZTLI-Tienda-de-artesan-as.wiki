@@ -1,7 +1,7 @@
-**1. R01 Registrar información y datos del usuario. **
+1. R01 Registrar información y datos del usuario.
 * Descripción: Se registrará en el sistema toda la información necesaria para llevar a cabo el registro de una persona y así poder hacer el envió 
 
-**2. R02 Validar registro del usuario. **
+2. R02 Validar registro del usuario. 
 * Descripción: Después de llevar a cabo el registro del usuario con los datos solicitados el sistema validara si son correctos o faltaron datos ya que todos los datos deberán de ser llenados obligatoriamente.
 
 3. R03 Registrar las compras realizadas
