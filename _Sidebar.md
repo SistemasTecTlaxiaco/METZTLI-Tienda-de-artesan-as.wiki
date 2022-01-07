@@ -4,7 +4,7 @@
 * [Índice][índice]
 * [lista de ilustraciones][lista de ilustraciones]
 * [lista de tablas][lista de tablas]
-* [introducción][introducción]
+1. [introducción][introducción]
 
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
