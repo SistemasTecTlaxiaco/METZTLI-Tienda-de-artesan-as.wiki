@@ -3,7 +3,7 @@
 * [Portada][portada]
 * [Índice][índice]
 * [Lista de ilustraciones][lista de ilustraciones]
-* [lista de tablas][lista de tablas]
+* [Lista de tablas][Lista de tablas]
 1. [introducción][introducción]
 2. [Participantes del proyecto][Participantes del proyecto]
 3. [Descripción del sistema][Descripción del sistema]
@@ -20,8 +20,8 @@
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
   [índice]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE
-  [lista de ilustraciones]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones
-  [lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
+  [Lista de ilustraciones]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones
+  [Lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
   [introducción]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n
   [Participantes del proyecto]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Participantes-Del-Proyecto
   [Descripción del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Descripci%C3%B3n-Del-Sistema
