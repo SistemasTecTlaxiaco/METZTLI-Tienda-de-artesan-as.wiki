@@ -3,7 +3,7 @@
 ## **Links**
 
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada)
-## [índice] (https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE/_edit)
+## [índice](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE)
 ## [Listado de Ilustraciones](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones)
 ##  [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas)
 ## [1.  Introducción](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n)
