@@ -2,10 +2,20 @@
 * [Home][home]
 * [Portada][portada]
 * [Índice][índice]
-* [lista de ilustraciones][lista de ilustraciones]
+* [Lista de ilustraciones][lista de ilustraciones]
 * [lista de tablas][lista de tablas]
 1. [introducción][introducción]
-
+2. [Participantes del proyecto][Participantes del proyecto]
+3. [Descripción del sistema]
+4. [Objetivos del sistema]
+5. [Catálogos de requisitos del sistema]
+>* 5.1 [Requisitos de Almacenamiento de información}
+>* 5.2 [Requisitos Funcionales]
+>* 5.3 [Diagramas de caso de uso]
+>* 5.2.2 [Definición de actores]
+>* 5.2.3 [Casos de uso del sistema]
+>* 5.3 [Requisitos no funcionales]
+6.[Matriz de rastreabilidad Objetivos/ Requisitos]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
@@ -13,3 +23,4 @@
   [lista de ilustraciones]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Ilustraciones
   [lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
   [introducción]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n
+[Participantes del proyecto]
