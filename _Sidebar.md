@@ -1,6 +1,8 @@
 # My menu
-* [Home][Home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Home][home]
+* [Portada][portada]
+* [Índice][índice]
 
- [Home]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
+ [home]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
+ [portada]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
+ [índice]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/%C3%8DNDICE
