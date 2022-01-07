@@ -1,6 +1,9 @@
 # Compra y venta de productos Oaxaqueando 
-![Ilustracion1: Compra - Venta ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/1.jpg)
+![Ilustracion3: Compra - Venta ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/1.jpg)
+Ilustración 3.Compra-venta
 # Productos de Oaxaqueando
-![Ilustracion2: Productos](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/2.jpg)
+![Ilustracion4: Productos](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/2.jpg)
+Ilustración 4.Productos
 # Ubicación 
-![Ilustracion3:Ubicacion](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/3.jpg)
+![Ilustracion5:Ubicacion](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/3.jpg)
+Ilustración 5.Ubicacion 
