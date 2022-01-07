@@ -1,5 +1,7 @@
 
 ![Ilustracion5: Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/WhatsApp%20Image%202022-01-06%20at%2010.11.03%20PM.jpeg)
+Tabla 2. Requisitos funcionales
+
 1. R01 Registrar información y datos del usuario.
 * Descripción: Se registrará en el sistema toda la información necesaria para llevar a cabo el registro de una persona y así poder hacer el envió 
 
