@@ -1,2 +1,4 @@
-![](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/Actor1.jpg)xz
+![](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/Actor1.jpg)
+Ilustración 6. Administrador del sistema 
 ![](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/Actor%202.jpg)
+Ilustración 7. Usuario
