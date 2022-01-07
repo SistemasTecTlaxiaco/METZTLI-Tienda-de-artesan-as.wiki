@@ -15,7 +15,7 @@
 >* 5.2.2 [Definición de actores][Definición de actores]
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
 >* 5.3 [Requisitos no funcionales][Requisitos no funcionales]
-6.[Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
+6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
@@ -24,10 +24,10 @@
   [lista de tablas]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Lista-De-Tablas
   [introducción]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Introducci%C3%B3n
   [Participantes del proyecto]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Participantes-Del-Proyecto
-  [Descripción del sistema]: 
-  [Objetivos del sistema]: 
-  [Catálogos de requisitos del sistema]: 
-  [Requisitos de Almacenamiento de información]: 
+  [Descripción del sistema]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Descripci%C3%B3n-Del-Sistema
+  [Objetivos del sistema]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Objetivos-del-Sistema
+  [Catálogos de requisitos del sistema]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/5.1-Requisitos-De-Almacenamiento-De-Informaci%C3%B3n
+  [Requisitos de Almacenamiento de información]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-Funcionales
   [Requisitos Funcionales]: 
   [Diagramas de caso de uso]: 
   [Definición de actores]: 
