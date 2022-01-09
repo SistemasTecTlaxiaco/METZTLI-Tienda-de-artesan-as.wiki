@@ -1,4 +1,4 @@
-Bienvenido a la wiki de nuestro proyecto "Oaxaqueando". Aquí podrá encontrar la información general de este proyecto escolar para que las personas que visitan este repositorio lo puedan conocer.
+Bienvenido a la wiki de nuestro proyecto "Metztli". Aquí podrá encontrar la información general de este proyecto escolar para que las personas que visitan este repositorio lo puedan conocer.
 
 A la derecha podrá encontrar el índice con la información detallada de este proyecto (gestión, y documentación)
 
