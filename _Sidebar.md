@@ -14,7 +14,7 @@
 >* 5.3 [Diagramas de caso de uso][Diagramas de caso de uso]
 >* 5.2.2 [Definición de actores][Definición de actores]
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
->* 5.3 [Requisitos no funcionales][Requisitos no funcionales]
+>* 5.4 [Requisitos no funcionales][Requisitos no funcionales]
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
