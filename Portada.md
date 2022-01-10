@@ -1,2 +1,1 @@
-
-![Portada](https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/blob/main/portada.png)
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Port2.png)
