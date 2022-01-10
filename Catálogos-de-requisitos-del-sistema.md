@@ -5,7 +5,7 @@ Ilustración 7.  Objetivos
 # Objetivos del sistema 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJE%20SIS.PNG)
 Tabla 7. Objetivos del sistema.
-
+### Diligenciar a información de los proveedores
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB1.PNG)
 
 Ilustración 8. OBJ-S1 Diligenciar a información de los proveedores.
@@ -13,6 +13,7 @@ Ilustración 8. OBJ-S1 Diligenciar a información de los proveedores.
 
 Tabla 8. Diligenciar a información de los proveedores.
 
+###  Diligenciar a información del cliente.
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB2.PNG)
 
 Ilustración 9. OBJ-S2 Diligenciar a información del cliente.
@@ -22,12 +23,13 @@ Tabla 9. Diligenciar a información del cliente.
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB3.PNG)
 
+### Diligenciar a información de las compras y ventas
 Ilustración 10. OBJ-S3 Diligenciar a información de las compras y ventas
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S3.png)
 
 Tabla 10. Diligenciar a información de las compras y ventas
 
-
+### Diligenciar a información de los productos.
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB4.PNG)
 
 Ilustración 11. OBJ-S4 Diligenciar a información de los productos
@@ -35,7 +37,7 @@ Ilustración 11. OBJ-S4 Diligenciar a información de los productos
 
 Tabla 11. Diligenciar a información de los productos
 
-
+### Diligenciar el historial de las visitas
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB5.PNG)
 
 Ilustración 12. OBJ-S5 Diligenciar el historial de las visitas
