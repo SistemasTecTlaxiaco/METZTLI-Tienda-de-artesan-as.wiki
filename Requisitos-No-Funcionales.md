@@ -13,3 +13,7 @@ Tabla 12. Requisitos no funcionales
 ***
 ### RNF-03 Seguridad de datos 
 ![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/usabilidad.png)
+
+***
+### RNF-04 Dependibilidad 
+![Ilustracion4: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Dependibilidad.png)
