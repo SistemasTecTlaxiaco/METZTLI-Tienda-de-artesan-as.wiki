@@ -6,11 +6,11 @@ Tabla 12. Requisitos no funcionales
 ![Ilustracion2: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/eficacia.png)
 Tabla 13. Requisitos no funcionales(Eficacia)
 ***
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF2.png)
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF3.png)
 ![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/usabilidad-2.png)
 Tabla 14. Requisitos no funcionales(Usabilidad)
 ***
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF3.png)
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF2.png)
 ![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/sddatos.png)
 Tabla 15. Requisitos no funcionales(Seguridad de datos)
 ***
