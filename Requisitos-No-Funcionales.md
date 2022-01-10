@@ -1,5 +1,5 @@
 # Requisitos No Funcionales ⭐ 
-![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RQND-1.png)
+![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNO.png)
 Tabla 12. Requisitos no funcionales
 
 
