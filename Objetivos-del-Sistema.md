@@ -8,7 +8,6 @@ Tabla 1. Objetivos del sistema.
 Ilustración 1. OBJ-S1 Diligenciar a información de los proveedores.
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S1.png)
-
 Tabla 2. Diligenciar a información de los proveedores.
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB2.PNG)
