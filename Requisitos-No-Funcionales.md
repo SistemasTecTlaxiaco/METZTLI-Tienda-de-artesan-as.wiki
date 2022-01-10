@@ -1,26 +1,26 @@
 # Requisitos No Funcionales ⭐ 
-![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/requisitos%20no%20funcionales.png)
+![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RQND-1.png)
 Tabla 12. Requisitos no funcionales
 
 
 ***
-### RNF-01 Eficiencia 
-![Ilustracion2: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/eficiencia.png)
-Tabla 13. Requisitos no funcionales(Eficiencia)
+### RNF-01 Eficacia
+![Ilustracion2: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/eficacia.png)
+Tabla 13. Requisitos no funcionales(Eficacia)
 ***
 ### RNF-02 Usabilidad 
-![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/usabilidad.png)
+![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/usabilidad-2.png)
 Tabla 14. Requisitos no funcionales(Usabilidad)
 ***
 ### RNF-03 Seguridad de datos 
-![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/usabilidad.png)
+![Ilustracion3: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/sddatos.png)
 Tabla 15. Requisitos no funcionales(Seguridad de datos)
 ***
 ### RNF-04 Dependibilidad 
-![Ilustracion4: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Dependibilidad.png)
+![Ilustracion4: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Dependibilidad-2.png)
 Tabla 16. Requisitos no funcionales(Dependibilidad)
 
 ***
 ### RNF-05 Robustez 
-![Ilustracion5: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Robustez.png)
+![Ilustracion5: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/robustez-2.png)
 Tabla 17. Requisitos no funcionales(Robustez)
