@@ -45,42 +45,42 @@ Tabla 12. Diligenciar el historial de las visitas
 
 # Requisitos funcionales 
 ![Ilustracion5: Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF.png)     
-Tabla 11. Requisitos funcionales
+Tabla 13. Requisitos funcionales
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F1.png)
-Ilustración 11. RF-01 Registrar compra / venta realizada
+Ilustración 13. RF-01 Registrar compra / venta realizada
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF1.png)
-Tabla 12. Registrar compra / venta realizada
+Tabla 14. Registrar compra / venta realizada
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F2.png)
-Ilustración 12. RF-02 Registrar información del producto
+Ilustración 14. RF-02 Registrar información del producto
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF2.png)
-Tabla 13.Registrar información del producto
+Tabla 15.Registrar información del producto
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F3.png)
-Ilustración 13. RF-03 Reasignar datos del producto
+Ilustración 15. RF-03 Reasignar datos del producto
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF3.png)
-Tabla 14. Reasignar datos del producto
+Tabla 16. Reasignar datos del producto
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F4.png)
-Ilustración 14. RF-04 Buscar datos del producto
+Ilustración 16. RF-04 Buscar datos del producto
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF4.png)
-Tabla 15. Buscar datos del producto
+Tabla 17. Buscar datos del producto
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F5.png)
-Ilustración 15. RF-05 Control de las ventas realizadas 
+Ilustración 17. RF-05 Control de las ventas realizadas 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF5.png)
-Tabla 16. Control de las ventas realizadas
+Tabla 18. Control de las ventas realizadas
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F6.png)
-Ilustración 16. RF-06 Garantía del producto
+Ilustración 18. RF-06 Garantía del producto
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF6.png)
-Tabla 17.Garantía del producto
+Tabla 19.Garantía del producto
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F7.png)
-Ilustración 17. RF-07 Reasignar datos del cliente
+Ilustración 19. RF-07 Reasignar datos del cliente
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF7.png)
-Tabla 18. Reasignar datos del cliente
+Tabla 20. Reasignar datos del cliente
 
 # Requisitos no funcionales
 ![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNO.png)
