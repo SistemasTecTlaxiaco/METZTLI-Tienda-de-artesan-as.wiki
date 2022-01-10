@@ -1,4 +1,4 @@
-Bienvenido a la wiki de este proyecto: Una tienda en línea de artesanías llamada METZTLI. Aquí encontrarás información general acerca del mismo. Este proyecto nació como una idea en un proyecto escolar y se espera construirlo hasta llevarlo al plano real. Por el momento se tiene la información que presentamos aquí.
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Check.png)Bienvenido a la wiki de este proyecto: Una tienda en línea de artesanías llamada METZTLI. Aquí encontrarás información general acerca del mismo. Este proyecto nació como una idea en un proyecto escolar y se espera construirlo hasta llevarlo al plano real. Por el momento se tiene la información que presentamos aquí.
 
 Si deseas obtener más datos y ver detalles de cada especificación puedes echar un vistazo al índice que tienes a tu derecha. Una vez más, ¡BIENVENIDO!.
 
