@@ -21,9 +21,9 @@ Ilustración 9. OBJ-S2 Diligenciar a información del cliente.
 
 Tabla 9. Diligenciar a información del cliente.
 
+### Diligenciar a información de las compras y ventas
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB3.PNG)
 
-### Diligenciar a información de las compras y ventas
 Ilustración 10. OBJ-S3 Diligenciar a información de las compras y ventas
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S3.png)
 
