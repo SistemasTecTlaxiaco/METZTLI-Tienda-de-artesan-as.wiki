@@ -30,18 +30,18 @@ Tabla 10. Diligenciar a información de las compras y ventas
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB4.PNG)
 
-Ilustración 10. OBJ-S4 Diligenciar a información de las visitas
+Ilustración 11. OBJ-S4 Diligenciar a información de los productos
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S4.png)
 
-Tabla 10. Diligenciar a información de las ventas 
+Tabla 11. Diligenciar a información de los productos
 
 
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB5.PNG)
 
-Ilustración 10. OBJ-S5 Diligenciar el historial de las visitas
+Ilustración 12. OBJ-S5 Diligenciar el historial de las visitas
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBKJ-S5.png)
 
-Tabla 10. Diligenciar el historial de las visitas 
+Tabla 12. Diligenciar el historial de las visitas 
 
 # Requisitos funcionales 
 ![Ilustracion5: Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNF.png)     
