@@ -1,49 +1,30 @@
 # REQUISITOS DE INFORMACIÓN
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJGENS.png)
-Ilustración 7.  Objetivos
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Req.png)
+Tabla 7.  Requisitos de información.
 
-# Objetivos del sistema 
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJE%20SIS.PNG)
-Tabla 7. Objetivos del sistema.
-### Diligenciar a información de los proveedores
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB1.PNG)
+### Datos del cliente
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RI1.png)
+Ilustración 8. RI-01 Datos del cliente
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/alm1.png) 
+Tabla 8. Datos del cliente
 
-Ilustración 8. OBJ-S1 Diligenciar a información de los proveedores.
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S1.png)
+### Datos del proveedor
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RI2.png)
+Ilustración 9. RI-02 Datos del proveedor
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/alm2.png)
+Tabla 9. Datos del proveedor
 
-Tabla 8. Diligenciar a información de los proveedores.
+### Datos del negocio 
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RI3.png)
+Ilustración 10. RI-03 Datos del negocio 
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/alm3.png)
+Tabla 10. Datos del negocio 
 
-###  Diligenciar a información del cliente.
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB2.PNG)
-
-Ilustración 9. OBJ-S2 Diligenciar a información del cliente.
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S2.png)
-
-Tabla 9. Diligenciar a información del cliente.
-
-### Diligenciar a información de las compras y ventas
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB3.PNG)
-
-Ilustración 10. OBJ-S3 Diligenciar a información de las compras y ventas
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S3.png)
-
-Tabla 10. Diligenciar a información de las compras y ventas
-
-### Diligenciar a información de los productos.
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB4.PNG)
-
-Ilustración 11. OBJ-S4 Diligenciar a información de los productos
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBJ-S4.png)
-
-Tabla 11. Diligenciar a información de los productos
-
-### Diligenciar el historial de las visitas
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OB5.PNG)
-
-Ilustración 12. OBJ-S5 Diligenciar el historial de las visitas
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/OBKJ-S5.png)
-
-Tabla 12. Diligenciar el historial de las visitas 
+### Datos del producto
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RI4.png)
+Ilustración 11. RI-04 Datos del producto
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Alm4.png)
+Tabla 11.Datos del Producto 
 
 
 
