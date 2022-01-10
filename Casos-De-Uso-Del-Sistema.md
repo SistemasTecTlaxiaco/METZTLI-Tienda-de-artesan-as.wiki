@@ -30,13 +30,13 @@ Tabla 8.Realizar devolución de la venta
 
 # Subsistema Gestión de las ventas realizadas
 ## Registrar las ventas realizadas  
-![u7](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta7.png)
+![u7](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%207.png)
 Tabla 9.Registrar Ubicación 
 
 # Registrar las compras realizadas 
-![u8](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta8.png)
+![u8](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%208.png)
 Tabla 10. Registrar y acumular las bonificaciones de los clientes
  
 # Devolución de venta 
-![u9](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta9.png)
+![u9](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%209.png)
 Tabla 11.Cajear las bonificaciones de los clientes
