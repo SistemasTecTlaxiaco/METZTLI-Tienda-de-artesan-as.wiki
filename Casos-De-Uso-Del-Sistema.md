@@ -3,37 +3,40 @@
 Ilustración 8. Caso uso del sistema 
 
 # Subsistema Gestión de Usuarios 
+## Alta de Usuario
 ![uso1](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta1.png)
 Tabla 3.Registrar compras realizadas 
 
-# 
-![u2](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta2.png)
+# Baja de un usuario 
+![u2](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%202.png)
 Tabla 4.Registrar datos del producto.
 
-# 
-![u3](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta3.png)
+# Modificación de los datos de Usuario
+![u3](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%203.png)
 Tabla 5.Actualizar datos del producto
 
 # Casos de uso del subsistema Gestión del Producto 
-![u4](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta4.png)
+## Alta del producto 
+![u4](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%204.png)
 Tabla 6.Buscar datos del producto
 
-#  
-![u5](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta5.png)
+# Baja del producto
+![u5](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%205.png)
 Tabla 7. Registrar las ventas realizadas 
 
-# 
-![u6](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta6.png)
+# Modificación de los datos del Producto 
+![u6](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta%206.png)
 Tabla 8.Realizar devolución de la venta
 
-# Subsistema Gestión de las ventas realizadas 
+# Subsistema Gestión de las ventas realizadas
+## Registrar las ventas realizadas  
 ![u7](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta7.png)
 Tabla 9.Registrar Ubicación 
 
-# 
+# Registrar las compras realizadas 
 ![u8](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta8.png)
 Tabla 10. Registrar y acumular las bonificaciones de los clientes
  
-# 
+# Devolución de venta 
 ![u9](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/F%20alta9.png)
 Tabla 11.Cajear las bonificaciones de los clientes
