@@ -94,6 +94,9 @@ Ilustración 19. RF-07 Reasignar datos del cliente
 ![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RF7.png)
 Tabla 20. Reasignar datos del cliente
 
+
+
+
 # Requisitos no funcionales
 ![Ilustracion1: Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/RNO.png)
 Tabla 21. Requisitos no funcionales
