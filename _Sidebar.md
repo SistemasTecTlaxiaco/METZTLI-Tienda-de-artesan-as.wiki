@@ -41,3 +41,8 @@
   [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales
   [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos
  [Diagramas de clases]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
+ [Metodología de Desarrollo]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Metodolog%C3%ADa-de-Desarrollo
+ [Diseño de mockup]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Dise%C3%B1o-de-mockup
+ [Codificación de contrato]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Codificaci%C3%B3n-de-contrato
+ [Pruebas]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Pruebas
+ [Conclusión]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Conclusi%C3%B3n
