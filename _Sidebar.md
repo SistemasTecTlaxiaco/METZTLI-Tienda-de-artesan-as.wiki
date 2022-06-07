@@ -40,3 +40,4 @@
   [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Casos-De-Uso-Del-Sistema
   [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales
   [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos
+  [Diagrama de clases]https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
