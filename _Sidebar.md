@@ -16,12 +16,12 @@
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
 >* 5.4 [Requisitos no funcionales][Requisitos no funcionales]
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
-7.Diagramas de clases 
-8.Metodologia de Desarrollo 
-9.Diseño de mockup
-10.Codificación de contrato 
-11.Pruebas 
-12.Conclusión 
+7.[Diagramas de clases][Diagramas de clases]
+8.[Metodología de Desarrollo][Metodología de Desarrollo]
+9.[Diseño de mockup][Diseño de mockup]
+10.[Codificación de contrato] [Codificación de contrato]
+11.[Pruebas][Pruebas]
+12.[Conclusión][Conclusión]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
@@ -40,4 +40,4 @@
   [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Casos-De-Uso-Del-Sistema
   [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales
   [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos
-  [Diagrama de clases]https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
+ [Diagramas de clases]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
