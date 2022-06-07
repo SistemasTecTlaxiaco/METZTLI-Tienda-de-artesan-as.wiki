@@ -16,6 +16,12 @@
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
 >* 5.4 [Requisitos no funcionales][Requisitos no funcionales]
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
+7.Diagramas de clases 
+8.Metodologia de Desarrollo 
+9.Diseño de mockup
+10.Codificación de contrato 
+11.Pruebas 
+12.Conclusión 
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
