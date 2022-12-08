@@ -16,12 +16,23 @@
 >* 5.2.3 [Casos de uso del sistema][Casos de uso del sistema]
 >* 5.4 [Requisitos no funcionales][Requisitos no funcionales]
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
-7. [Diagramas de clases][Diagramas de clases]
-8. [Metodología de Desarrollo][Metodología de Desarrollo]
-9. [Diseño de mockup][Diseño de mockup]
-10. [Codificación de contrato][Codificación de contrato]
-11. [Pruebas][Pruebas]
-12. [Conclusión][Conclusión]
+Planeación 
+7. [Estructura de desglose de proyecto EDT][Estructura de desglose de proyecto EDT]
+8. [Plan de calidad][Plan de calidad][Plan de calidad][Plan de calidad]
+9. [Métricas con SonarQube][Métricas con SonarQube]
+10. [Test case(Test Rial)][Test case(Test Rial)]
+11. [Costos de desarrollo del proyecto][Costos de desarrollo del proyecto]
+12. [Complejidad ciclomatica][Complejidad ciclomatica]
+Producto DRA
+13. [Diagramas de clases][Diagramas de clases]
+14. [Metodología de Desarrollo][Metodología de Desarrollo]
+Metodología de desarrollo ejecución
+Sprint 1  
+15. [Diseño de mockup][Diseño de mockup]
+Sprint 2
+16. [Codificación de contrato][Codificación de contrato]
+17. [Pruebas][Pruebas]
+18. [Conclusión][Conclusión]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
