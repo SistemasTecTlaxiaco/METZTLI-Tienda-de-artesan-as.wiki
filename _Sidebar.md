@@ -19,12 +19,12 @@
 
 Planeación 
 
-7. [Estructura de desglose de proyecto EDT][Estructura de desglose de proyecto EDT]
-8. [Plan de calidad][Plan de calidad][Plan de calidad][Plan de calidad]
-9. [Métricas con SonarQube][Métricas con SonarQube]
-10. [Test case(Test Rial)][Test case(Test Rial)]
-11. [Costos de desarrollo del proyecto][Costos de desarrollo del proyecto]
-12. [Complejidad ciclomatica][Complejidad ciclomatica]
+7.[Estructura de desglose de proyecto EDT][Estructura de desglose de proyecto EDT]
+8.[Plan de calidad][Plan de calidad][Plan de calidad][Plan de calidad]
+9.[Métricas con SonarQube][Métricas con SonarQube]
+10.[Test case(Test Rial)][Test case(Test Rial)]
+11.[Costos de desarrollo del proyecto][Costos de desarrollo del proyecto]
+12.[Complejidad ciclomatica][Complejidad ciclomatica]
 
 Producto DRA
 
