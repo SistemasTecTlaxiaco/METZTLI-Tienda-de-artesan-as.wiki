@@ -58,7 +58,7 @@ Sprint 2
   [Definición de actores]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Definici%C3%B3n-De-Actores
   [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Casos-De-Uso-Del-Sistema
   [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Requisitos-No-Funcionales
-  [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---
+  [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Matriz-De-Rastreabilidad-Objetivos---Requisitos
  [Estructura de desglose de proyecto EDT]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Estructura-de-desglose-de-proyecto-EDT
  [Plan de calidad]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Plan-de-calidad
  [Métricas con SonarQube]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/M%C3%A9tricas-con-SonarQube
