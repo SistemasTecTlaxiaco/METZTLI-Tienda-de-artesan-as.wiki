@@ -65,7 +65,6 @@ Sprint 2
  [Test case(Test Rial)]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Test-case(Test-Rial)
 [Costos de desarrollo del proyecto]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Costos-de-desarrollo-del-proyecto
  [Complejidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Complejidad-ciclomatica
-Requisitos
  [Diagramas de clases]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Diagrama-de-clases
  [Metodología de Desarrollo]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Metodolog%C3%ADa-de-Desarrollo
  [Diseño de mockup]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Dise%C3%B1o-de-mockup
