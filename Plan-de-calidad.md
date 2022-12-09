@@ -3,11 +3,11 @@ Sprint, a continuación, se muestra el inicio de los sprint
 
 ![image](https://user-images.githubusercontent.com/79929272/206600785-ece01f6d-54cb-44e1-af94-1561bf432ef6.png)
 
-En el sprint dos lo que se hizo fue definir los pasos que requerirán para la planeación
+En el sprint dos lo que se hizo fue definir los pasos que requerirán para la planeación.
 
 ![image](https://user-images.githubusercontent.com/79929272/206600927-877e17e3-c88c-43c0-97d5-0e69e06286c0.png)
 
-En el sprint tres seguimos con el proceso de ejecución, en este sprint se tienen las actividades mas importantes que se realizaran
+En el sprint tres seguimos con el proceso de ejecución, en este sprint se tienen las actividades mas importantes que se realizaran.
 
 ![image](https://user-images.githubusercontent.com/79929272/206601343-39c354ec-c063-4869-b6bf-cf8fd2dc8f9b.png)
 
