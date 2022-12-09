@@ -42,6 +42,8 @@ Sprint 2
 16. [Codificación de contrato][Codificación de contrato]
 17. [Pruebas][Pruebas]
 18. [Conclusión][Conclusión]
+19. [Anexos Cierre(Acta de acuerdo de la reuniones)][Anexos Cierre(Acta de acuerdo de la reuniones)]
+20.[Ácronos][Ácronos]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
@@ -72,3 +74,5 @@ Sprint 2
  [Codificación de contrato]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Codificaci%C3%B3n-de-contrato
  [Pruebas]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Pruebas
  [Conclusión]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Conclusi%C3%B3n
+ [Anexos Cierre(Acta de acuerdo de la reuniones)]:https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/wiki/Anexos-Cierre-(Acta-de-acuerdo-de-la-reuniones)
+ [Ácronos]:https://github.com/Near-University-Tec-de-Tlaxiaco/METZTLI/wiki/Diagramas-de-clases/_edit
