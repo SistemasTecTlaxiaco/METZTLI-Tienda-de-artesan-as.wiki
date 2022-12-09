@@ -43,7 +43,7 @@ Sprint 2
 17. [Pruebas][Pruebas]
 18. [Conclusión][Conclusión]
 19. [Anexos Cierre(Acta de acuerdo de la reuniones)][Anexos Cierre(Acta de acuerdo de la reuniones)]
-20.[Ácronos][Ácronos]
+20. [Ácronos][Ácronos]
 
   [home]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki
   [portada]: https://github.com/SistemasTecTlaxiaco/Oaxaqueando-Oaxaca-/wiki/Portada
