@@ -1,1 +1,3 @@
-Conclusión final
+Podríamos comentar que al final de la realización de los sprints de este semestre se ha tenido cierto avance importante en cuanto a la parte financiera, a la parte del recurso económico que va a ser la parte central del proyecto puesto que se trata de una tienda en línea, donde principalmente se manejará dinero, en este casi dinero digital, monedas virtuales por medio de contratos inteligentes en la blockchain.
+Por el momento ha quedado el contrato inteligente de acuerdo a las necesidades de la tienda en línea, quizás más adelante debamos realizar algún cambio en cuanto a la funcionalidad del mismo, o quizás se presenten nuevos errores que deban ser corregidos para el correcto funcionamiento del sistema.
+Pero por el momento tenemos más en claro el funcionamiento de un contrato inteligente y sobre todo su creación y codificación.
