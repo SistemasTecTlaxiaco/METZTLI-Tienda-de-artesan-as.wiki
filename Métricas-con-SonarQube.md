@@ -19,21 +19,27 @@ Para ello iniciaremos sesión desde el usuario donde se desea clonar el reposito
 ![image](https://user-images.githubusercontent.com/79929272/206603270-f3b488b1-6376-4f24-a6bf-b36b404e48fd.png)
 
 Seleccionamos la opción de “Only select repositories” 
+
 ![image](https://user-images.githubusercontent.com/79929272/206603297-e674da5b-611c-4c64-99f9-c932592aa31f.png)
 
 Buscamos el repositorio a clonar 
+
 ![image](https://user-images.githubusercontent.com/79929272/206603344-37dad864-7fb7-4d9d-838c-aedc0785bf42.png)
 
 Aguardamos los cambios y damos clic en Install
+
 ![image](https://user-images.githubusercontent.com/79929272/206603375-1ac7eca6-19b8-40e7-8350-35fe037bc16b.png)
 
 Como podemos observar nuestro repositorio ya se ha importado
+
 ![image](https://user-images.githubusercontent.com/79929272/206603401-f71dcc5f-8a81-4d2b-9c58-fd3aafc47dda.png)
 
 Seleccionamos el repositorio de Metztli y enseguida nos saldrá una pequeña ventana en la cual le damos en la opción “configuración”.
+
 ![image](https://user-images.githubusercontent.com/79929272/206603477-142550e5-4cf4-4e0a-93f5-5bddea715fa9.png)
 
 Como se puede observar nuestro repositorio ya se creó con éxito
+
 ![image](https://user-images.githubusercontent.com/79929272/206603509-c10b36e1-eec5-4878-9bf0-543b5bdfb984.png)
 
 
