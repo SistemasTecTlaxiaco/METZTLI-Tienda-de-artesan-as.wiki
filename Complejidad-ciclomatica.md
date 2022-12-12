@@ -1,6 +1,6 @@
 COMPLEJIDAD CICLOMÁTICA
 
-![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Screenshot_3591.png)dfdf
+![](https://github.com/SistemasTecTlaxiaco/METZTLI-Tienda-de-artesan-as/blob/main/Screenshot_3591.png)
 
 
 FÓRMULA
