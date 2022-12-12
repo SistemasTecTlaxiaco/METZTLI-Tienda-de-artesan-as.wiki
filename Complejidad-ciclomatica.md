@@ -4,7 +4,7 @@ COMPLEJIDAD CICLOMÁTICA
 
 
 FÓRMULA
-VG= a-n+2
-VG= 21-16+12
-VG= 5+2
-VG= 7
+1. VG= a-n+2
+2. VG= 21-16+12
+3. VG= 5+2
+4. VG= 7
